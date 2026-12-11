@@ -25,9 +25,10 @@ modelled on a reference portfolio.
 3. Stay fast, accessible, responsive and stable on mobile, tablet and desktop.
 
 ### Current phase
-**Phase 1 (setup) is complete. Phase 2 (the redesign) starts only when the user
-approves it.** `src/pages/setup-check*.tsx` is a temporary verification page,
-to be deleted when the real home page lands.
+**Phase 1 (setup) and the typography system are complete. Phase 2 (the
+redesign) starts only when the user approves it.** `src/pages/setup-check*.tsx`
+and `src/pages/typography-specimen.tsx` (`/typography`) are temporary
+verification pages, to be deleted when the real home page lands.
 
 ## Source of truth for content
 
@@ -68,6 +69,7 @@ Rules:
 
 ```bash
 npm install           # install dependencies
+npm run fonts         # fetch General Sans (also runs before dev and build)
 npm run dev           # dev server, http://localhost:5173
 npm run typecheck     # tsc -b
 npm run lint          # oxlint
@@ -183,12 +185,34 @@ Rules:
 ## Tailwind CSS v4 conventions
 - Configuration lives in CSS: `@theme` / `@theme inline` in `src/index.css`.
   Never add `tailwind.config.js`, never install Tailwind v3.
-- Design tokens (colours, fonts, sizes) are CSS variables in `src/index.css`,
+- Design tokens (colours, fonts, sizes) are CSS variables in `src/index.css`
+  and the files it imports from `src/styles/`,
   exposed through `@theme inline`; use them as utilities (`bg-background`,
   `text-foreground`, ...).
 - Use utilities in markup; put complex keyframes and multi-property effects in
   `src/index.css` under `@layer components` or `@utility`.
 - Use `cn()` from `@/lib/utils` to merge classes.
+
+## Typography
+- Families (tokens in `src/styles/typography.css`, faces in `src/styles/fonts.css`):
+  `font-display` / `font-body` General Sans (headings, body, nav, buttons, UI);
+  `font-editorial` Instrument Serif (italic accent words, the odd expressive
+  heading); `font-mono` Geist Mono (metadata, counters, project numbers, labels).
+- Set text with the `type-*` utilities, which fix family, size, weight,
+  line-height and tracking together: `type-hero`, `type-section`,
+  `type-subheading`, `type-lead`, `type-body`, `type-small`, `type-meta`,
+  `type-editorial-heading`. Modifiers: `type-caps` (capitals: looser
+  tracking, weight 500), `type-editorial` (an italic serif span inside a sans
+  heading, one or two words). Don't hand-roll sizes with arbitrary values.
+- Sizes follow the reference's vw proportions with a switch at 800px
+  (`REFERENCE_ANALYSIS.md`, "Typography: measured sizes"). Negative tracking
+  only on hero/section/subheading. Instrument Serif is an accent: never body
+  copy, never a whole section of text.
+- General Sans is **not in git** (ITF FFL forbids public redistribution):
+  `npm run fonts` fetches it, and `predev`/`prebuild` run that automatically.
+  Never commit, subset or convert it.
+- `/typography` is the temporary specimen page; check type changes there at
+  390, 768 and 1440 before using them in a section.
 
 ## shadcn/ui conventions
 - Add components with the CLI, from the project root:

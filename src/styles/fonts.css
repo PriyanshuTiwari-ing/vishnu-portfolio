@@ -1,0 +1,90 @@
+/*
+ * Self-hosted web fonts. Files are the unmodified official releases:
+ *
+ * General Sans    Indian Type Foundry, ITF Free Font License (FFL) v2.0.
+ *                 Not committed (the FFL forbids redistribution through a
+ *                 public repository); `npm run fonts` downloads it from
+ *                 Fontshare into assets/fonts/general-sans/ (git-ignored).
+ *                 Variable font, wght 200-700.
+ * Instrument Serif Instrument, SIL OFL 1.1 (assets/fonts/instrument-serif/OFL.txt).
+ *                 Static Regular and Italic, weight 400 only.
+ * Geist Mono      Vercel, SIL OFL 1.1 (assets/fonts/geist-mono/OFL.txt).
+ *                 Variable font, wght 100-900.
+ *
+ * The "... Fallback" faces resize a local system font to the web font's
+ * average glyph width and vertical metrics (measured with fontTools against
+ * Arial/Times/Courier-metric fonts), so the swap moves as little text as
+ * possible (CLS).
+ */
+
+@font-face {
+  font-family: "General Sans";
+  src: url("../assets/fonts/general-sans/GeneralSans-Variable.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../assets/fonts/instrument-serif/InstrumentSerif-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../assets/fonts/instrument-serif/InstrumentSerif-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../assets/fonts/geist-mono/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* General Sans Regular: avg lowercase advance 0.498em vs Arial 0.482em. */
+@font-face {
+  font-family: "General Sans Fallback";
+  src: local("Arial"), local("Helvetica"), local("Liberation Sans");
+  size-adjust: 103.4%;
+  ascent-override: 97.7%;
+  descent-override: 23.2%;
+  line-gap-override: 9.7%;
+}
+
+/* Instrument Serif: 0.384em (0.404em italic) vs Times 0.452em (0.439em). */
+@font-face {
+  font-family: "Instrument Serif Fallback";
+  src: local("Times New Roman"), local("Times"), local("Liberation Serif");
+  font-style: normal;
+  size-adjust: 85%;
+  ascent-override: 116.5%;
+  descent-override: 36.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Instrument Serif Fallback";
+  src: local("Times New Roman Italic"), local("Times Italic"), local("Liberation Serif Italic");
+  font-style: italic;
+  size-adjust: 92%;
+  ascent-override: 107.6%;
+  descent-override: 33.7%;
+  line-gap-override: 0%;
+}
+
+/* Geist Mono and Courier New share a 0.6em advance; only metrics differ. */
+@font-face {
+  font-family: "Geist Mono Fallback";
+  src: local("Courier New"), local("Courier"), local("Liberation Mono");
+  ascent-override: 100.5%;
+  descent-override: 29.5%;
+  line-gap-override: 0%;
+}
