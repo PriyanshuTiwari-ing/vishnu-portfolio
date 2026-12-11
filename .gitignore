@@ -1,0 +1,5 @@
+# reanimate skill: dependencies are installed per machine by scripts/setup.sh
+.claude/skills/reanimate/scripts/node_modules/
+# reanimate capture/compare evidence (commit only if you want it in the repo)
+.reanimate/
+node_modules/
