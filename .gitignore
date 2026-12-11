@@ -27,3 +27,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# General Sans (ITF Free Font License): may not be redistributed from a public
+# repository. Fetched from Fontshare by scripts/fetch-fonts.mjs (npm run fonts).
+src/assets/fonts/general-sans/

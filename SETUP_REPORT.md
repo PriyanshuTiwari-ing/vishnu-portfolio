@@ -124,7 +124,6 @@ nothing without a terminal):
 | cn | 0.5.2 | shadcn's class merger; replaces `clsx` + `tailwind-merge` for shadcn code |
 | clsx | 2.1.1 | Used by Glassy UI components |
 | tw-animate-css | 1.4.0 | shadcn animation utilities |
-| @fontsource-variable/geist | 5.3.1 | shadcn's default font; **likely replaced** when Phase 2 picks the type pairing |
 | @radix-ui/react-dialog, -slot, -toast | 1.3.4 / 1.5.3 / 1.3.4 | Glassy UI dependencies |
 | gsap | 3.15.1 | ScrollTrigger, Flip, SplitText, Observer included |
 | @gsap/react | 2.1.2 | `useGSAP` |
@@ -144,6 +143,21 @@ Not installed, by decision:
 
 `npm ls` shows no invalid or unmet peer dependencies. React resolves to one copy.
 `npm audit`: 0 vulnerabilities.
+
+### Fonts (added in the typography task, 2026-12-11)
+`@fontsource-variable/geist` (shadcn's default) was **removed**; the fonts below
+replace it. All are unmodified official files (no subsetting or conversion).
+
+| Font | Source | Licence | Files | In git? |
+|---|---|---|---|---|
+| General Sans 2.000 | Fontshare (Indian Type Foundry), `api.fontshare.com/v2/fonts/download/general-sans` | ITF Free Font License v2.0 | `GeneralSans-Variable.woff2` (wght 200–700, 38 kB) + `FFL.txt` | **No.** The FFL allows self-hosting on our own site but forbids redistribution through a public repository. `npm run fonts` (`scripts/fetch-fonts.mjs`, run automatically by `predev`/`prebuild`) downloads the zip and extracts the two files byte for byte into `src/assets/fonts/general-sans/` (git-ignored). Verified identical to the manually downloaded zip. |
+| Instrument Serif 1.000 | github.com/Instrument/instrument-serif | SIL OFL 1.1 | Regular + Italic woff2 (static, 400 only; no variable version exists) + `OFL.txt` | Yes |
+| Geist Mono 1.700 | github.com/vercel/geist-font | SIL OFL 1.1 | `GeistMono-Variable.woff2` (wght 100–900; renamed file only) + `OFL.txt` | Yes |
+
+The builder (Vercel or a laptop) needs to reach `api.fontshare.com` once; in
+this cloud environment that host was added to the network allowlist, and Node
+needs `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt` to use
+the proxy. Italic General Sans was not downloaded: nothing in the design uses it.
 
 ## 5. Configuration
 

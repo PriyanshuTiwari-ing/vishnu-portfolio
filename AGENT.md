@@ -105,7 +105,8 @@ Do not use glass for decoration, and do not install the templates or the
 ## Maintaining consistency
 
 - One source for each kind of value: content in `src/data`, motion in
-  `motion-tokens.ts`, colours/fonts in `src/index.css` tokens, GSAP setup in
+  `motion-tokens.ts`, colours in `src/index.css` tokens, fonts and the type
+  scale in `src/styles/` (`type-*` utilities, see CLAUDE.md "Typography"), GSAP setup in
   `lib/gsap.ts`.
 - New sections follow the existing section pattern (data in, semantic markup,
   motion hook); match neighbouring code's naming and structure.

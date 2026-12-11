@@ -80,6 +80,49 @@ Licensing note for Phase 2: Stack Sans Headline and Ruthie are on Google Fonts
 file. Choose our own pairing in the same roles: an ultra-light grotesk for
 display and a script accent.
 
+### Typography: measured sizes (Reanimate inspection, 2026-12-11)
+The reference sets `html { font-size: 0.8333vw }` at every width, so each size
+is a fixed share of the viewport, with a jump at the 800px breakpoint.
+Computed styles from `capture.ts --no-video` inspect.json at three viewports
+(font-size / weight / line-height):
+
+| Element | 1440 | 768 | 390 |
+|---|---|---|---|
+| Cinematic title (light-font, caps) | 192px (13.33vw) / 700 / 0.8 | 140.8px (18.33vw) | 71.5px |
+| Script accent in that title (ruthie) | 240px (1.25em), tracking −0.05em | 179px | 91px |
+| CTA title (regular-font, caps) | 90px (6.25vw) / 100 / 0.79 | 96px (12.5vw) | 48.7px |
+| Journal heading | 84px / 400 / 1.0 | 96px | 48.7px |
+| Process heading (light, title case) | 60px (4.17vw) / 200 / 1.0 | 51.2px (6.67vw) / 1.1 | 26px |
+| Process step title (ruthie) | 72px / 1.2 | 67px | 34px |
+| Facts numbers (ruthie) | 120px | 128px | 65px |
+| Facts paragraph (regular) | 24px (1.67vw) / 200 | 32px (4.17vw) | 16.2px |
+| Services / step paragraphs | 18px / 1.1 | 28.8px | 14.6px |
+| Expertise list (light) | 14.4px | 25.6px | 13px |
+| Hero paragraph (light) | 13.2px / 1.2, +0.02em | 21.1px | 10.7px |
+| Nav links (light) | 13.2–14.4px / 200 / 1.0 | — | — |
+| Ledger labels (regular) | 14.4px / 300 | 19.2px | 9.75px |
+| Hero marquee (`.rail h4`, caps) | 228px (19rem) | — | — |
+
+Observed in screenshots: caps titles read as medium weight with only slightly
+tight tracking; title-case headings read as regular weight at line-height ~1.0.
+
+**How our type system maps onto this** (`src/styles/typography.css`,
+specimen at `/typography`). Display sizes keep the reference's vw
+proportions; small text is clamped to readable sizes instead of following
+the reference's vw root down to 10px on phones or up to 29px on tablets:
+
+| Token / utility | Reference role | Result vs reference (computed, Δ) |
+|---|---|---|
+| `type-hero` | Cinematic title | 0% at 390 / 768 / 1440 / 1920 |
+| `type-section` (+ `type-caps`) | CTA / journal heading | 0% at all four |
+| `type-subheading` | Process heading | 0% at all four |
+| `type-lead` | Facts paragraph | 0% at all four |
+| `type-body` | Services / step copy | 0% at 1440; +9% at 390; −43% at 768 (capped at 1–1.125rem) |
+| `type-small` | Nav, hero copy, expertise | +7% at 1440; +21% at 390 (13px floor); −38% at 768 |
+| `type-meta` | Ledger, counters, labels | −11% at 1440; +15% at 390; −40% at 768 (0.7–0.85rem) |
+| `type-editorial` | Script accent (ruthie) | Instrument Serif italic at 1.05em, not 1.25em: its cap height already matches General Sans |
+
+
 ### Persistent chrome (code + observed)
 - **Logo** `.logo-3d`: fixed, top 3%, left 2%, 120×120, a two-sided card (front and
   back images, `perspective: 1000px`). Fades in after the intro.
