@@ -1,0 +1,899 @@
+{
+  "shipbihar": {
+    "text": "Back\nAvailable for New Project\nBackend\nDistributed Systems\nSHIPBIHAR /REAL PROJECT\n\nShipBihar aggregates several courier providers behind one API. It authenticates users with rotating JWT refresh tokens, prices shipments from a Redis-cached rate table, settles payments through a wallet, and pushes every booking onto a RabbitMQ pipeline so a slow provider never blocks a request.\n\nLive Preview\nContact Me\nSERVICE\nBackend architecture, payments, async pipeline\nROLE\nSole backend engineer\nTOOLS\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\n\nThe interesting problem was reconciliation: payments, provider responses and shipment status all arrive at different times, so the wallet and the queue had to agree on a single source of truth.\n\n/More Work\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\nREAL PROJECT\nSentinelMind - AI Decision Review Platform\nFull Stack\nAI\n\nA decision-review tool that stores past calls and uses a language model to surface what changed.\n\nNext.js\nTypeScript\nTailwind CSS\nSupabase\nPostgres\nRecharts\nGemini\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-CFdjWbyY.webp",
+        "ShipBihar home screen on mobile, showing the courier booking entry point"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Live Preview",
+        "https://github.com/vishnuweb-a/aggregator-software"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "REAL PROJECT\nSentinelMind - AI Decision Review Platform\nFull Stack\nAI\n\nA decision-review tool that stores past calls and uses a language model to surface what changed.\n\nNext.js\nTypeScript\nTailwind CSS\nSupabase\nPostgres\nRecharts\nGemini",
+        "/project/sentinelmind"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "scalable-ecommerce-platform": {
+    "text": "Back\nAvailable for New Project\nProduction\nInfrastructure\nYARNVIA /REAL PROJECT\n\nA commerce application taken from local development to a live host: application code, hosting, domain and DNS configuration, and the production environment around it. It sustained approximately 1,000 requests per hour and the work contributed to a reported 20 percent growth improvement.\n\nContact Me\nSERVICE\nApplication work, deployment, production infrastructure\nROLE\nDeveloper and operator\nTOOLS\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nMost of the value here was operational rather than architectural - knowing what breaks after deployment is a different skill from getting it working locally.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nSentinelMind - AI Decision Review Platform\nFull Stack\nAI\n\nA decision-review tool that stores past calls and uses a language model to surface what changed.\n\nNext.js\nTypeScript\nTailwind CSS\nSupabase\nPostgres\nRecharts\nGemini\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-fzWP7fOS.webp",
+        "Yarnvia home screen with search, category navigation, a featured collection and the cart"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nSentinelMind - AI Decision Review Platform\nFull Stack\nAI\n\nA decision-review tool that stores past calls and uses a language model to surface what changed.\n\nNext.js\nTypeScript\nTailwind CSS\nSupabase\nPostgres\nRecharts\nGemini",
+        "/project/sentinelmind"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "sentinelmind": {
+    "text": "Back\nAvailable for New Project\nFull Stack\nAI\nSENTINELMIND /REAL PROJECT\n\nSentinelMind records decisions and their reasoning, then reads them back with context. It is a Next.js application over Supabase and Postgres, with Google Gemini handling the analysis pass and Recharts rendering the trends.\n\nLive Preview\nContact Me\nSERVICE\nProduct engineering, data model, model integration\nROLE\nSole developer\nTOOLS\nNext.js\nTypeScript\nTailwind CSS\nSupabase\nPostgres\nRecharts\nGemini\n\nThe hard part was not the model call - it was designing a schema that keeps a decision, its context and its outcome linked well enough to be worth reviewing later.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Live Preview",
+        "https://github.com/vishnuweb-a/hindsight-mvp"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "nycom": {
+    "text": "Back\nAvailable for New Project\nFull Stack\nDeployment\nNYCOM /REAL PROJECT\n\nNycom is a React and Vite application backed by Supabase, with Zod validating every form boundary and Cloudinary handling media transforms and delivery. It runs across Vercel and Hostinger with its own domain configuration.\n\nLive Preview\nContact Me\nSERVICE\nFrontend architecture, content pipeline, deployment\nROLE\nSole developer\nTOOLS\nReact\nTypeScript\nVite\nTailwind CSS\nZod\nSupabase\nCloudinary\n\nValidating at the edges with Zod meant the Supabase layer could stay thin, and the media pipeline never had to guess what it was being handed.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Live Preview",
+        "https://github.com/vishnuweb-a/nycom"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "foss-club-website": {
+    "text": "Back\nAvailable for New Project\nFrontend\nCommunity\nFOSS CLUB /REAL PROJECT\n\nA community site for a free and open source software club. The landing view is set in a terminal idiom - monospaced, bracketed, over a dark field - and lays the club out in four numbered steps: learn the foundations, build something real, contribute in public, grow together. It is a React 19 application on Vite, typed throughout, with Tailwind CSS 4 for the interface.\n\nContact Me\nSERVICE\nFrontend architecture and interface build\nROLE\nSole developer\nTOOLS\nReact 19\nTypeScript\nVite\nTailwind CSS 4\n\nThe terminal framing does real work here: a club that asks people to contribute in public reads better in the idiom its members already write in.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/foss-club-B-i38fgk.webp",
+        "FOSS Club landing view on mobile, showing the four-step introduction"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "furniture-display": {
+    "text": "Back\nAvailable for New Project\nFrontend\nLanding Page\nFURNITURE DISPLAY /REAL PROJECT\n\nA landing page for a furniture business selling bunk beds, single beds, study tables, desk benches and writing chairs into homes, hostels and classrooms. There is no cart: the page carries a persistent contact bar so an enquiry goes straight to WhatsApp or a phone call, which is how the business actually takes orders.\n\nContact Me\nSERVICE\nLanding page build and enquiry flow\nROLE\nSole developer\nTOOLS\nPython\nJavaScript\nCSS\n\nSkipping the checkout was the right call. The shortest path to a sale here is a message, so the whole page is arranged to produce one.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/furniture-Bb3w7n87.webp",
+        "Furniture landing page on mobile, showing the headline and the persistent enquiry bar"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "github-code-rag": {
+    "text": "Back\nAvailable for New Project\nAI\nRetrieval\nCODE RAG /EXPLORATION\n\nA retrieval system that chunks a repository, embeds it into ChromaDB, and answers questions about it through Qwen2.5-Coder running under Ollama. Indexing, semantic search and context-aware retrieval are exposed as FastAPI endpoints, and nothing leaves the machine.\n\nContact Me\nSERVICE\nRetrieval architecture, embedding pipeline, API design\nROLE\nSole developer\nTOOLS\nFastAPI\nChromaDB\nOllama\nQwen2.5-Coder\n\nChunk boundaries decided the quality of every answer. Splitting on syntax rather than line count was the change that made retrieval usable.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "deployment-platform": {
+    "text": "Back\nAvailable for New Project\nInfrastructure\nLinux\nDEPLOY PLATFORM /EXPLORATION\n\nA Node service that takes a repository URL, clones it, installs dependencies, assigns a port and brings the application up under Linux process management. It runs on an AWS EC2 instance configured from scratch: SSH key authentication, networking, reverse proxy, DNS.\n\nContact Me\nSERVICE\nServer provisioning, process management, networking\nROLE\nSole developer\nTOOLS\nNode.js\nUbuntu\nDocker\nAWS EC2\nSSH\n\nBuilding this was the fastest way to understand what a platform-as-a-service is actually doing between a git push and a live URL.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "expense-tracker": {
+    "text": "Back\nAvailable for New Project\nMobile\nReact Native\nEXPENSE TRACKER /EXPLORATION\n\nA mobile expense tracker built on React Native and Expo, with Expo Router handling navigation and TypeScript covering the data model. The home view carries the month balance, income and expense totals, a spend breakdown by category and a recent transaction list.\n\nLive Preview\nContact Me\nSERVICE\nMobile application, navigation, local persistence\nROLE\nSole developer\nTOOLS\nReact Native\nExpo\nTypeScript\nExpo Router\n\nExpo Router made the navigation tree readable, which mattered more than expected once the app had more than four screens.\n\n/More Work\nREAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay\nREAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS\n\nVishnu Bhardwaj\n\nBackend Developer\n\nRohtak, Haryana\n\nvb16vishnu@gmail.com\n+91 9204734808\nAvailable for New Project\nHave a project in mind?\n\nIf you need an API that stays up under load, a queue that does not lose work, or an idea carried from a repository to a running server, I would like to hear about it. Tell me what you are building and where it is stuck.\n\nContact Me\nVishnu Bhardwaj\nGitHub\nLinkedIn\nEmail\nPhone\nWork\nService\nExperience\nAbout\nContact\nDownload Resume",
+    "imgs": [
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/expense-tracker-DHvz024z.webp",
+        "Expense tracker home screen showing balance, category breakdown and recent transactions"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/ship-bihar-card-BAumi00q.webp",
+        "ShipBihar shipment booking interface"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/yarnvia-card-DRnwnZgW.webp",
+        "Yarnvia storefront on mobile, showing search, category navigation and a featured collection"
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ],
+      [
+        "https://vishnu-bhardwaj-lac.vercel.app/assets/avatar-CQPHH2oN.webp",
+        ""
+      ]
+    ],
+    "links": [
+      [
+        "Back",
+        "/"
+      ],
+      [
+        "Live Preview",
+        "https://github.com/vishnuweb-a/expense-tracker-mobile-application"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "REAL PROJECT\nShipBihar - Logistics and Courier Aggregation Backend\n\nA courier aggregation backend that prices, books and tracks shipments across multiple providers.\n\nBackend\nDistributed Systems\nNode.js\nExpress\nMongoDB\nRedis\nRabbitMQ\nRazorpay",
+        "/project/shipbihar"
+      ],
+      [
+        "REAL PROJECT\nYarnvia - Scalable E-commerce Platform\n\nA production apparel storefront handling roughly a thousand requests an hour, deployed and maintained end to end.\n\nProduction\nInfrastructure\nNode.js\nMongoDB\nNginx\nLinux\nDNS",
+        "/project/scalable-ecommerce-platform"
+      ],
+      [
+        "vb16vishnu@gmail.com",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "+91 9204734808",
+        "tel:+919204734808"
+      ],
+      [
+        "Contact Me",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Vishnu Bhardwaj",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/vishnuweb-a"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/vishnu-bhardwaj-81006b382"
+      ],
+      [
+        "Email",
+        "mailto:vb16vishnu@gmail.com"
+      ],
+      [
+        "Phone",
+        "tel:+919204734808"
+      ],
+      [
+        "Work",
+        "/#work"
+      ],
+      [
+        "Service",
+        "/#service"
+      ],
+      [
+        "Experience",
+        "/#experience"
+      ],
+      [
+        "About",
+        "/#about"
+      ],
+      [
+        "Contact",
+        "/#contact"
+      ],
+      [
+        "Download Resume",
+        "/vishnu-bhardwaj-resume.pdf"
+      ]
+    ]
+  },
+  "does-not-exist": {
+    "text": "404\n\nPAGE NOT FOUND\n\nThat address does not match anything on this site. It may have been renamed, or the link that brought you here may be out of date.\n\nBack to home\nView the work",
+    "imgs": [],
+    "links": [
+      [
+        "Back to home",
+        "/"
+      ],
+      [
+        "View the work",
+        "/#work"
+      ]
+    ]
+  }
+}
