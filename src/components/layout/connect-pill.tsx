@@ -38,7 +38,14 @@ export function ConnectPill({ delay = heroMotion.delay, onOpen }: ConnectPillPro
             last = y
           },
         })
-        return () => trigger.kill()
+        // A keyboard user tabbing to the hidden pill gets it back on screen.
+        const el = root.current
+        const reveal = () => gsap.to(el, { xPercent: 0, duration: hide.duration, ease: hide.ease, overwrite: true })
+        el?.addEventListener('focusin', reveal)
+        return () => {
+          trigger.kill()
+          el?.removeEventListener('focusin', reveal)
+        }
       })
     },
     { scope: root, dependencies: [delay] },
