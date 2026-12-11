@@ -345,10 +345,21 @@ loader and show the hero at rest.
 ---
 
 ## Phase 2 build: mapping and deviations (2026-12-11)
-- **Intro (§3):** counter and burn timings as in the reference; the burn is
-  our own fbm-noise shader. It plays once per session, never after a reload,
-  never under reduced motion. The hero starts at 6 s (6.5 s for late parts),
-  not 8.5 s / 9 s.
+- **Intro (§3):** layered as on the reference. At the back is the burn
+  canvas, a #990000 plane. Over it sits a #990000 sheet with a Ruthie counter
+  (33.33vw, or 41.67vw at ≤800px, letter-spacing 1px), which fades over
+  1.45 s once the count ends. On top is a film grain jittering at 0.09 s in
+  6 steps. The burn is our own shader with the reference's behaviour: a
+  bottom-to-top ramp plus 3 noise octaves, a threshold from −3 to 2, a pow-8
+  edge glow, scanlines and grain. It starts 2.9 s after the count starts and
+  runs 3 s with power2.inOut.
+  - Verified with Reanimate (virtual clock, 25 fps, 0–5.8 s): mean mismatch
+    1.41 %, timing error ≤ 0.08 s, burn progress identical at each sample.
+  - Not copied: the reference's "click anywhere to activate the experience"
+    line (there is no sound here) and its grain PNG (a third-party asset).
+  - It plays once per session, never after a reload, and never under
+    reduced motion. The hero starts at 6 s (6.5 s for late parts), not the
+    reference's 8.5 s / 9 s, because there is no 3D emblem to fill the gap.
 - **About (§5):** title is Vishnu's role ("Backend *Developer*"). No flame
   section-break images.
 - **Services (§6):** all 6 services roll through one pin of

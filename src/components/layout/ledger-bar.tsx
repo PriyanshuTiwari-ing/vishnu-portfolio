@@ -22,6 +22,9 @@ export function LedgerBar({ delay = heroMotion.delay }: LedgerBarProps) {
     () => {
       const mm = gsap.matchMedia()
       mm.add(mediaConditions.motion, () => {
+        const at = delay >= heroMotion.delayAfterIntro ? heroMotion.delayAfterIntroLate : delay
+        // The words come in with the icons, so the bar is not visible through the intro's burn.
+        gsap.fromTo(root.current, { autoAlpha: 0 }, { autoAlpha: 1, ...chromeMotion.ledgerIn, delay: at })
         gsap.fromTo(
           '[data-ledger-plus]',
           { rotation: 90, scale: 0 },

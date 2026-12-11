@@ -199,6 +199,8 @@ Rules:
   `font-display` / `font-body` General Sans (headings, body, nav, buttons, UI);
   `font-editorial` Instrument Serif (italic accent words, the odd expressive
   heading); `font-mono` Geist Mono (metadata, counters, project numbers, labels).
+  `font-script` Ruthie (OFL) is used only by the intro counter (`type-counter`),
+  as on the reference loader.
 - Set text with the `type-*` utilities, which fix family, size, weight,
   line-height and tracking together: `type-hero`, `type-section`,
   `type-subheading`, `type-lead`, `type-body`, `type-small`, `type-meta`,
