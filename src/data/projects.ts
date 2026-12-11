@@ -6,7 +6,13 @@
  * deliberately rather than silently:
  * - Several "Live Preview" buttons point at GitHub repositories, not live sites
  *   (recorded here as `previewHref`).
- * - PETZO and HACKPRIX have no detail page (`detail` is undefined).
+ * - PETZO and HACKPRIX have no detail page (`detail` is undefined), and the live
+ *   site showed no image for them. Their `card` and `mobile` images are
+ *   screenshots of their own live websites, taken on 2026-12-11 at 1280x720 and
+ *   390x844 (@2x) at the user's request.
+ *
+ * The redesign shows only the projects in `featuredSlugs` (chosen by the user
+ * on 2026-12-11); `allProjects` keeps the full recovered record.
  * - Detail pages without their own gallery image fell back to the ShipBihar and
  *   Yarnvia card images.
  */
@@ -16,6 +22,10 @@ import fossClub from '@/assets/images/foss-club.webp'
 import fossClubCard from '@/assets/images/foss-club-card.webp'
 import furniture from '@/assets/images/furniture.webp'
 import furnitureCard from '@/assets/images/furniture-card.webp'
+import hackprix from '@/assets/images/hackprix.webp'
+import hackprixCard from '@/assets/images/hackprix-card.webp'
+import petzo from '@/assets/images/petzo.webp'
+import petzoCard from '@/assets/images/petzo-card.webp'
 import shipBihar from '@/assets/images/ship-bihar.webp'
 import shipBiharCard from '@/assets/images/ship-bihar-card.webp'
 import yarnvia from '@/assets/images/yarnvia.webp'
@@ -53,10 +63,12 @@ export interface Project {
   /** "Live Preview" target on the detail page, as published. */
   previewHref?: string
   card?: ProjectImage
+  /** Phone-size screenshot, for projects without a detail page. */
+  mobile?: ProjectImage
   detail?: ProjectDetail
 }
 
-export const projects: Project[] = [
+export const allProjects: Project[] = [
   {
     slug: 'petzo',
     title: 'PETZO',
@@ -67,6 +79,8 @@ export const projects: Project[] = [
     stack: ['React Native', 'Expo', 'Clerk', 'Supabase'],
     githubHref: 'https://github.com/vishnuweb-a/petai',
     liveHref: 'https://petai-web-lovat.vercel.app/',
+    card: { src: petzoCard, alt: 'PETZO website home page on desktop' },
+    mobile: { src: petzo, alt: 'PETZO website home page on mobile' },
   },
   {
     slug: 'hackprix',
@@ -77,6 +91,8 @@ export const projects: Project[] = [
     stack: [],
     githubHref: 'https://github.com/vishnuweb-a/hackprix',
     liveHref: 'https://hackprixfossclub.vercel.app/',
+    card: { src: hackprixCard, alt: 'HACKPRIX website home page on desktop' },
+    mobile: { src: hackprix, alt: 'HACKPRIX website home page on mobile' },
   },
   {
     slug: 'shipbihar',
@@ -270,6 +286,15 @@ export const projects: Project[] = [
     },
   },
 ]
+
+/** The projects shown in the redesign, in this order (user's choice, 2026-12-11). */
+export const featuredSlugs = ['petzo', 'hackprix', 'foss-club-website'] as const
+
+export const projects: Project[] = featuredSlugs.map((slug) => {
+  const project = allProjects.find((p) => p.slug === slug)
+  if (!project) throw new Error(`Unknown featured project: ${slug}`)
+  return project
+})
 
 export const workSection = {
   eyebrow: 'Selected work / 2026',
