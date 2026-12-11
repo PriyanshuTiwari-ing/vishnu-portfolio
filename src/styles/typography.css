@@ -20,6 +20,8 @@
 @theme static {
   --font-display: "General Sans", "General Sans Fallback", ui-sans-serif, system-ui, sans-serif;
   --font-body: "General Sans", "General Sans Fallback", ui-sans-serif, system-ui, sans-serif;
+  /* Intro counter only (the reference loader's script face). */
+  --font-script: "Ruthie", cursive;
   --font-editorial: "Instrument Serif", "Instrument Serif Fallback", ui-serif, Georgia, serif;
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, SFMono-Regular, Menlo, monospace;
 
@@ -75,6 +77,7 @@
   :root {
     --text-hero: clamp(3.5rem, 18.33vw, 9rem);
     --text-marquee: 29.17vw;
+    --text-counter: 41.67vw;
     --text-section: clamp(2.5rem, 12.5vw, 6rem);
     --text-subheading: clamp(1.5rem, 6.67vw, 3.5rem);
     --text-lead: clamp(1rem, 4.17vw, 2rem);
@@ -100,12 +103,13 @@
 }
 
 @utility type-counter {
-  font-family: var(--font-editorial);
+  /* Reference .number-count: Ruthie 40rem (33.33vw), 50rem (41.67vw) at
+     <=800px, letter-spacing 1px, line-height 1. */
+  font-family: var(--font-script);
   font-size: var(--text-counter);
-  font-style: italic;
   font-weight: 400;
   line-height: 1;
-  font-variant-numeric: tabular-nums;
+  letter-spacing: 1px;
 }
 
 @utility type-section {

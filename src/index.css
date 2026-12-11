@@ -147,3 +147,30 @@
     color: var(--color-bone);
   }
 }
+
+/*
+ * Film grain over the intro (grey noise at 4% alpha, so the red keeps its tone) (REFERENCE_ANALYSIS.md §3: the reference's
+ * .site-pre-loader:after). The reference tiles a noise PNG from a third-party
+ * host; ours is our own SVG turbulence. Same box (125% from -12.5%) and the
+ * same jitter: 0.09 s, 6 steps, repeating.
+ */
+@layer components {
+  .intro-grain {
+    position: absolute;
+    inset: -12.5%;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0.04'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)'/%3E%3C/svg%3E")
+      repeat center center;
+    pointer-events: none;
+    animation: intro-grain 0.09s steps(6) infinite;
+  }
+}
+
+@keyframes intro-grain {
+  0%,
+  100% { transform: translate(0); }
+  10% { transform: translateY(-10%); }
+  30% { transform: translate(-10%, 5%); }
+  50% { transform: translateY(10%); }
+  70% { transform: translate(10%, -5%); }
+  90% { transform: translate(10%, 5%); }
+}

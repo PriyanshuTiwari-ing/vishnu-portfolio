@@ -10,6 +10,11 @@
  *                 Static Regular and Italic, weight 400 only.
  * Geist Mono      Vercel, SIL OFL 1.1 (assets/fonts/geist-mono/OFL.txt).
  *                 Variable font, wght 100-900.
+ * Ruthie          The Ruthie Project Authors, SIL OFL 1.1
+ *                 (assets/fonts/ruthie/OFL.txt). Latin subset as served by
+ *                 Google Fonts. Used only by the intro counter, the script
+ *                 face the reference loader uses; `block` so the counter
+ *                 never flashes a fallback face.
  *
  * The "... Fallback" faces resize a local system font to the web font's
  * average glyph width and vertical metrics (measured with fontTools against
@@ -87,4 +92,12 @@
   ascent-override: 100.5%;
   descent-override: 29.5%;
   line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Ruthie";
+  src: url("../assets/fonts/ruthie/ruthie-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
 }
