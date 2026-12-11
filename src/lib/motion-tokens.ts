@@ -64,13 +64,15 @@ export const anchorScroll = {
 
 /**
  * Hero entrance and marquee (REFERENCE_ANALYSIS.md §4, read from the
- * reference's code). `delay` is the return-visit delay; after the intro
- * loader the reference waits 8.5 s (9 s for the face, ledger icons and pill).
+ * reference's code). `delay` is the return-visit delay. After the intro the
+ * reference waits 8.5 s (9 s for the face, ledger icons and pill) while its
+ * 3D emblem fills the gap; we have no emblem, so the hero follows the burn
+ * (introMotion.heroDelay) and keeps the reference's 0.5 s offset.
  */
 export const heroMotion = {
   delay: 0.1,
-  delayAfterIntro: 8.5,
-  delayAfterIntroLate: 9,
+  delayAfterIntro: 6,
+  delayAfterIntroLate: 6.5,
   face: { from: { yPercent: 5, scale: 0.9, brightness: 0 }, duration: 3.5 },
   marqueeIn: { duration: 2 },
   introLines: { duration: 1.5, stagger: 0.01, ease: 'power3.out', blur: 4 },
@@ -108,4 +110,91 @@ export const chromeMotion = {
     lines: { duration: 0.35, ease: 'power3.inOut' },
     links: { duration: 0.8, stagger: 0.03, ease: 'power4.out', blur: 4 },
   },
+} as const
+
+/**
+ * Intro loader (REFERENCE_ANALYSIS.md §3, read from the reference's code).
+ * Counter 000→100 over 3.5 s power2.inOut; the burn transition starts at
+ * 2.9 s and runs 3 s power2.inOut. The reference then waits until 8.5 s
+ * while its 3D emblem (not ported) holds the screen; without it we start the
+ * hero as soon as the burn ends.
+ */
+export const introMotion = {
+  counter: { duration: 3.5, ease: 'power2.inOut' },
+  counterFade: { duration: 1.45, ease: 'power3.out' },
+  burnAt: 2.9,
+  burn: { duration: 3, ease: 'power2.inOut' },
+  heroDelay: 6,
+  storageKey: 'loaderPlayed',
+} as const
+
+/** About (§5). */
+export const aboutMotion = {
+  titleLetters: { duration: 1.2, ease: 'power3.out', stagger: { each: 0.05, from: 'random' }, start: 'top 50%' },
+  cinematicWords: { duration: 3, ease: 'power4.out', stagger: { each: 0.05, from: 'random' }, start: 'top 85%', y: 50, blur: 2 },
+  factChars: { duration: 1.4, ease: 'expo.out', stagger: { each: 0.04, from: 'random' }, y: 50, blur: 4 },
+  factWords: { duration: 1, ease: 'power4.out', stagger: { each: 0.05, from: 'random' }, y: 20, blur: 4, overlap: 0.8 },
+} as const
+
+/** Services pinned scene (§6). */
+export const servicesMotion = {
+  /** Heading characters grow to the marquee size while the intro box scrolls. */
+  headingGrowStagger: 0.1,
+  pin: { length: 690, scrub: 0.7 },
+  gridDraw: { duration: 3, stagger: 0.11 },
+  headingExit: { yPercent: -130, delay: 0.5, stagger: 0.1 },
+  wordIn: { stagger: 0.03, duration: 1 },
+  pointsIn: { stagger: 0.04, duration: 0.6 },
+  wordOut: { stagger: 0.02, duration: 1, gap: 0.2 },
+  fall: { rise: 2, open: 0.6, linesStagger: 0.04 },
+} as const
+
+/** Work card stack (§7). */
+export const workMotion = {
+  scrub: 0.15,
+  /** Card placement by offset from the current card (top as % of the stage). */
+  cardStates: {
+    current: { top: 25, scale: 1, opacity: 1 },
+    previous: { top: -10, scale: 0.3, opacity: 0.4 },
+    gone: { top: -25, scale: 0, opacity: 0 },
+    next: { top: 60, scale: 0.3, opacity: 0.4 },
+    later: { top: 80, scale: 0.1, opacity: 0.1 },
+  },
+  cardTo: { duration: 0.6, ease: 'power3.out' },
+  bg: { out: 0.25, in: 0.6, toggle: 0.5 },
+  title: { y: 40, stagger: 0.035, duration: 0.45, ease: 'power2.out' },
+  desc: { stagger: 0.018, duration: 0.35, overlap: 0.2 },
+  ringRadius: 35,
+  view: { in: 0.4, out: 0.6, ease: 'power2.out' },
+  sheet: { open: 1.7, close: 1.5, ease: 'power4.inOut', dim: 0.3 },
+  sheetImage: { duration: 2.5, ease: 'power4.inOut' },
+  sheetText: { y: 50, duration: 1.2, delay: 0.8, stagger: 0.12, ease: 'power3.out' },
+  sheetTags: { y: 20, scale: 0.9, duration: 0.6, delay: 1, stagger: 0.05, ease: 'power3.out' },
+  sheetGallery: { y: 80, duration: 1.2, delay: 1.2, stagger: 0.12, ease: 'power4.out' },
+} as const
+
+/** Process / experience (§8). */
+export const processMotion = {
+  heading: { y: 80, stagger: 0.05, duration: 0.8, ease: 'power4.out', start: 'top 75%' },
+  intro: { y: 40, stagger: 0.015, duration: 0.7, ease: 'power3.out', start: 'top 80%' },
+  box: { y: 120, duration: 0.8, ease: 'power4.out', start: 'top 80%' },
+  boxTitle: { y: 60, stagger: 0.05, duration: 0.5, ease: 'power4.out', overlap: 0.4 },
+  boxText: { y: 30, stagger: 0.015, duration: 0.4, ease: 'power3.out', overlap: 0.35 },
+  beamParallax: -20,
+} as const
+
+/** Contact CTA and dialog (§11). */
+export const contactMotion = {
+  ctaChars: { y: 150, rotateX: -90, scale: 0.7, blur: 4, duration: 0.8, stagger: 0.01, ease: 'expo.out', start: 'top 75%' },
+  modalOpen: { duration: 1.2, ease: 'power4.inOut' },
+  modalContent: { y: 60, stagger: 0.08, duration: 0.8, delay: 0.35, ease: 'power3.out' },
+  modalClose: { duration: 1, ease: 'power4.inOut' },
+} as const
+
+/** Footer (§12): marquee out and back, monogram turn. */
+export const footerMotion = {
+  marqueeOut: 50,
+  marqueeBack: 40,
+  logoTurn: 8,
+  logoHoverScale: 6,
 } as const

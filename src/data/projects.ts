@@ -300,3 +300,14 @@ export const workSection = {
   eyebrow: 'Selected work / 2026',
   heading: 'Projects that move with you.',
 } as const
+
+/** Labels on the live site's project pages, verbatim ("View" is the card cursor label). */
+export const projectLabels = {
+  back: 'Back',
+  live: 'Live Preview',
+  github: 'GitHub',
+  service: 'Service',
+  role: 'Role',
+  tools: 'Tools',
+  view: 'View',
+} as const

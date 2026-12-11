@@ -344,6 +344,28 @@ loader and show the hero at rest.
 
 ---
 
+## Phase 2 build: mapping and deviations (2026-12-11)
+- **Intro (§3):** counter and burn timings as in the reference; the burn is
+  our own fbm-noise shader. It plays once per session, never after a reload,
+  never under reduced motion. The hero starts at 6 s (6.5 s for late parts),
+  not 8.5 s / 9 s.
+- **About (§5):** title is Vishnu's role ("Backend *Developer*"). No flame
+  section-break images.
+- **Services (§6):** all 6 services roll through one pin of
+  (6 + 3) × 100%. The heading grows per char (fontSize, scrubbed) inside the
+  stage instead of a Flip hand-off. No service photographs, so no `.uiux`
+  clip reveals. The fall panel uses a clip-path and carries "How I work".
+- **Work (§7):** the 3 featured projects; card states, background
+  crossfade, word rebuild, ring counter and VIEW label as in the reference.
+  The case study opens as a right-hand panel built on Radix Dialog.
+- **Process → Experience (§8):** the 7 roles in the alternating box layout.
+  The beam is a CSS gradient. No 3D emblem.
+- **Contact (§11):** the dialog opens the visitor's mail app (mailto), with
+  no third-party form service. The pill, the CTA button and the footer note
+  all open it.
+- **Footer (§12):** name marquee (50 s out, 40 s back) and a "VB" monogram
+  turning on Y in the place of the 3D emblem. No sound.
+
 ## Reference problems not to copy
 - Console error on load: `Model failed to load: ReferenceError: regControls is
   not defined`; two 404s; a request to a blocked image host.

@@ -60,6 +60,12 @@ export const contact = {
     cta: 'Start a project',
   },
   footerNote: "don't be shy.",
+  /**
+   * Interface labels for the contact dialog's form (added for the redesign;
+   * the live site had mailto links only). Sending opens the visitor's mail app
+   * addressed to profile.email: nothing is posted to a third-party service.
+   */
+  form: { name: 'Name', email: 'Email', message: 'Message', submit: 'Send', close: 'Close' },
 } as const
 
 /** In-page anchors used by the live site's navigation. Counts are derived from data. */

@@ -25,10 +25,11 @@ modelled on a reference portfolio.
 3. Stay fast, accessible, responsive and stable on mobile, tablet and desktop.
 
 ### Current phase
-**Phase 1 (setup) and the typography system are complete. Phase 2 (the
-redesign) starts only when the user approves it.** `src/pages/setup-check*.tsx`
-and `src/pages/typography-specimen.tsx` (`/typography`) are temporary
-verification pages, to be deleted when the real home page lands.
+**Phase 2 (the redesign) is in progress.** The home page `/` has every
+section: intro loader, hero, about, services, work (with case-study panel),
+experience, contact CTA and dialog, footer. Blog and Awards are left out (no
+real content). `src/pages/setup-check*.tsx` and `src/pages/typography-specimen.tsx`
+(`/typography`) are temporary verification pages, to be deleted before launch.
 
 ## Source of truth for content
 
