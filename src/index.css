@@ -6,6 +6,15 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Reference palette (REFERENCE_ANALYSIS.md § Colour). Blood red fails
+   contrast for small text on black: use it for display type and fields only. */
+@theme {
+  --color-blood: #990000;
+  --color-ember: rgb(214, 4, 7);
+  --color-bone: #f5f5f5;
+  --color-ink: #000000;
+}
+
 @theme inline {
     /* Fonts and type scale live in styles/typography.css; shadcn reads these two. */
     --font-heading: var(--font-display);
@@ -86,8 +95,9 @@
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
+    /* The reference is pure black with off-white text. */
+    --background: #000000;
+    --foreground: #f5f5f5;
     --card: oklch(0.205 0 0);
     --card-foreground: oklch(0.985 0 0);
     --popover: oklch(0.205 0 0);
@@ -129,4 +139,11 @@
   html {
     @apply font-sans;
     }
+}
+
+@layer base {
+  ::selection {
+    background: var(--color-blood);
+    color: var(--color-bone);
+  }
 }

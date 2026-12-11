@@ -61,3 +61,51 @@ export const anchorScroll = {
   durationMobile: 1.5,
   easing: (t: number) => 1 - Math.pow(1 - t, 4),
 } as const
+
+/**
+ * Hero entrance and marquee (REFERENCE_ANALYSIS.md §4, read from the
+ * reference's code). `delay` is the return-visit delay; after the intro
+ * loader the reference waits 8.5 s (9 s for the face, ledger icons and pill).
+ */
+export const heroMotion = {
+  delay: 0.1,
+  delayAfterIntro: 8.5,
+  delayAfterIntroLate: 9,
+  face: { from: { yPercent: 5, scale: 0.9, brightness: 0 }, duration: 3.5 },
+  marqueeIn: { duration: 2 },
+  introLines: { duration: 1.5, stagger: 0.01, ease: 'power3.out', blur: 4 },
+  factLines: { duration: 1.5, stagger: 0.03, ease: 'power3.out', blur: 4 },
+  background: { duration: 3 },
+  /** GSAP horizontalLoop helper defaults: speed 1 = 100 px/s, 30 px gap. */
+  marquee: { pixelsPerSecond: 100, gap: 30 },
+  /** Observer.onChangeY: timeScale ±6.25 over 0.2 s, back to ±1 over 1 s after 0.3 s. */
+  marqueeBoost: { scale: 6.25, rampIn: 0.2, hold: 0.3, settle: 1 },
+} as const
+
+/** Persistent chrome (REFERENCE_ANALYSIS.md "Persistent chrome"). */
+export const chromeMotion = {
+  navIn: { duration: 0.8, stagger: 0.03, ease: 'power3.out' },
+  navToggle: { duration: 0.35, ease: 'power3.out' },
+  /** Nav chars come back after this long without scrolling. */
+  navIdleShow: 3,
+  /** Ledger plus icons: rotation in degrees per pixel scrolled. */
+  ledgerRotatePerPx: 0.3,
+  ledgerIn: { duration: 1, ease: 'power3.out' },
+  pill: {
+    /**
+     * The reference tweens opacity and x in 0.5 s, but `.cta-connect` also has
+     * `transition: 2s cubic-bezier(.075,.82,.165,1)` (circ.out), so on screen
+     * both take ~2 s. We tween what is seen. Measured fade: 1.6-2 s.
+     */
+    fade: { duration: 2, ease: 'circ.out' },
+    magnet: 0.2,
+    follow: { duration: 0.4, ease: 'power3.out' },
+    release: { duration: 0.8, ease: 'elastic.out(1, 0.4)' },
+    hide: { xPercent: 300, duration: 2, ease: 'circ.out', after: 100 },
+  },
+  menu: {
+    bars: { duration: 0.8, stagger: 0.06, ease: 'power4.inOut' },
+    lines: { duration: 0.35, ease: 'power3.inOut' },
+    links: { duration: 0.8, stagger: 0.03, ease: 'power4.out', blur: 4 },
+  },
+} as const

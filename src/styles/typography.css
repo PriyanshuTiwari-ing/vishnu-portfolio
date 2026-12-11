@@ -29,6 +29,10 @@
   --text-hero--line-height: 0.82;
   --text-hero--letter-spacing: -0.04em;
 
+  /* Hero marquee: the reference's 19rem rail (15.83vw; 35rem = 29.17vw at
+     <=800px). A one-line decorative band, so no clamp. */
+  --text-marquee: 15.83vw;
+
   /* Section headings. Reference CTA / journal: 6.25vw (90px @1440),
      12.5vw at <=800px (96px @768, 48.7px @390), line-height 0.8-1.0. */
   --text-section: clamp(2.5rem, 6.25vw, 7.5rem);
@@ -67,6 +71,7 @@
 @media (max-width: 800px) {
   :root {
     --text-hero: clamp(3.5rem, 18.33vw, 9rem);
+    --text-marquee: 29.17vw;
     --text-section: clamp(2.5rem, 12.5vw, 6rem);
     --text-subheading: clamp(1.5rem, 6.67vw, 3.5rem);
     --text-lead: clamp(1rem, 4.17vw, 2rem);
@@ -80,6 +85,15 @@
   line-height: var(--text-hero--line-height);
   letter-spacing: var(--type-tracking, var(--text-hero--letter-spacing));
   text-wrap: balance;
+}
+
+@utility type-marquee {
+  font-family: var(--font-display);
+  font-size: var(--text-marquee);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
 }
 
 @utility type-section {

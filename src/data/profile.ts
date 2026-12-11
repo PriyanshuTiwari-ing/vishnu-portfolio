@@ -76,3 +76,32 @@ export const notFound = {
   body: 'That address does not match anything on this site. It may have been renamed, or the link that brought you here may be out of date.',
   actions: { home: 'Back to home', work: 'View the work' },
 } as const
+
+/**
+ * Persistent page chrome. Strings are verbatim from the live site ("Skip to
+ * content", "Let's Talk", "Download Resume"); the menu labels are accessible
+ * names for the compact-menu button.
+ */
+export const chrome = {
+  skipLink: 'Skip to content',
+  talk: "Let's Talk",
+  resume: 'Download Resume',
+  menu: { open: 'Open menu', close: 'Close menu' },
+  /** Second nav list (the reference lists its socials there). */
+  links: [
+    { label: 'GitHub', href: profile.socials.github },
+    { label: 'LinkedIn', href: profile.socials.linkedin },
+    { label: 'Download Resume', href: profile.resumeHref },
+  ],
+} as const
+
+/**
+ * Hero copy. The reference's marquee sentence is its owner's; ours repeats
+ * Vishnu's name and role. The role list holds three real facts in the place
+ * of the reference's three role lines.
+ */
+export const hero = {
+  marquee: `${profile.name} — ${profile.role}`,
+  intro: profile.headline,
+  facts: [profile.role, profile.focus, profile.location],
+} as const
